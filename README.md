@@ -38,6 +38,9 @@ Here is the folder structure of this app.
 ```bash
 portfolio-prudhvi/
   |- app/
+    |-- 5-layout.tsx
+    |-- 6-page.tsx
+    |-- 7-sitemap.ts
     |-- apple-icon.png
     |-- favicon.ico
     |-- globals.css
