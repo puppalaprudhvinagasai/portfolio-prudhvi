@@ -38,13 +38,13 @@ Here is the folder structure of this app.
 ```bash
 portfolio-prudhvi/
   |- app/
-    |-- 5-layout.tsx
     |-- 6-page.tsx
     |-- apple-icon.png
     |-- favicon.ico
     |-- globals.css
     |-- icon1.png
     |-- icon2.png
+    |-- layout.tsx
     |-- page.tsx
     |-- sitemap.ts
   |- components/
