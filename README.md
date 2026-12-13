@@ -52,7 +52,7 @@ portfolio-prudhvi/
     |-- main/
     |-- sub/
   |- config/
-    |-- 3-index.ts
+    |-- index.ts
   |- constants/
     |-- 4-index.ts
     |-- index.ts
