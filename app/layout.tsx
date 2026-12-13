@@ -18,56 +18,6 @@ export const viewport: Viewport = {
 
 export const metadata: Metadata = siteConfig;
 
-// Person structured data: tells Google this page is the page for this person.
-// Facebook URL goes in sameAs once we have the exact profile link.
-const personSchema = {
-  "@context": "https://schema.org",
-  "@type": "Person",
-  name: "Puppala Prudhvi Naga Sai",
-  alternateName: ["Puppala Prudhvi", "Prudhvi Puppala", "puppalaprudhvinagasai"],
-  jobTitle: "Chief Operating Officer",
-  worksFor: {
-    "@type": "Organization",
-    name: "Salow Technologies",
-    url: "https://salowtech.com/",
-  },
-  url: "https://portfolio-prudhvi-teal.vercel.app/",
-  image: [
-    {
-      "@type": "ImageObject",
-      url: "https://portfolio-prudhvi-teal.vercel.app/puppala-prudhvi-naga-sai.jpg",
-      width: 1193,
-      height: 1477,
-      caption: "Puppala Prudhvi Naga Sai, Chief Operating Officer at Salow Technologies",
-    },
-    {
-      "@type": "ImageObject",
-      url: "https://portfolio-prudhvi-teal.vercel.app/puppala-prudhvi-naga-sai-2.jpg",
-      width: 1200,
-      height: 1600,
-      caption: "Puppala Prudhvi Naga Sai, Chief Operating Officer at Salow Technologies",
-    },
-  ],
-  email: "mailto:puppalaprudhvinagasai@gmail.com",
-  address: {
-    "@type": "PostalAddress",
-    addressLocality: "Machilipatnam",
-    addressRegion: "Andhra Pradesh",
-    addressCountry: "IN",
-  },
-  alumniOf: {
-    "@type": "CollegeOrUniversity",
-    name: "Sri Vasavi Institute of Engineering & Technology",
-  },
-  sameAs: [
-    "https://www.linkedin.com/in/puppala-prudhvi-n-63a48b3a2",
-    "https://www.instagram.com/puppala_prudhvi_1015",
-    "https://www.facebook.com/salowtechnologies",
-    "https://github.com/puppalaprudhvinagasai",
-    "https://salowtech.com/",
-  ],
-};
-
 export default function RootLayout({ children }: PropsWithChildren) {
   return (
     <html lang="en">
@@ -77,10 +27,6 @@ export default function RootLayout({ children }: PropsWithChildren) {
           inter.className
         )}
       >
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(personSchema) }}
-        />
         <StarsCanvas />
         <Navbar />
         {children}
