@@ -55,7 +55,6 @@ portfolio-prudhvi/
     |-- index.ts
   |- constants/
     |-- 4-index.ts
-    |-- index.ts
   |- lib/
     |-- motion.ts
     |-- utils.ts
