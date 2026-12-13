@@ -1,4 +1,3 @@
-import { About } from "@/components/main/about";
 import { Encryption } from "@/components/main/encryption";
 import { Experience } from "@/components/main/experience";
 import { Hero } from "@/components/main/hero";
@@ -10,7 +9,6 @@ export default function Home() {
     <main className="h-full w-full">
       <div className="flex flex-col gap-20">
         <Hero />
-        <About />
         <Skills />
         <Encryption />
         <Projects />
