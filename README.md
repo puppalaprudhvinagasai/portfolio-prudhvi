@@ -45,7 +45,6 @@ portfolio-prudhvi/
     |-- icon1.png
     |-- icon2.png
     |-- layout.tsx
-    |-- page.tsx
     |-- sitemap.ts
   |- components/
     |-- main/
