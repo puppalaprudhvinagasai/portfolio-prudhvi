@@ -1,4 +1,3 @@
-import { FaFacebookF } from "react-icons/fa";
 import {
   RxGithubLogo,
   RxInstagramLogo,
@@ -9,7 +8,7 @@ export const SOCIALS = [
   {
     name: "Instagram",
     icon: RxInstagramLogo,
-    link: "https://www.instagram.com/puppala_prudhvi_1015",
+    link: "https://www.instagram.com/puppala_prudhvi_1015?lqvp=MTFtaHY0eGIxM2VudA==",
   },
   {
     name: "LinkedIn",
@@ -20,11 +19,6 @@ export const SOCIALS = [
     name: "GitHub",
     icon: RxGithubLogo,
     link: "https://github.com/puppalaprudhvinagasai",
-  },
-  {
-    name: "Facebook",
-    icon: FaFacebookF,
-    link: "https://www.facebook.com/salowtechnologies",
   },
 ] as const;
 
@@ -419,7 +413,7 @@ export const FOOTER_DATA = [
       {
         name: "Instagram",
         icon: RxInstagramLogo,
-        link: "https://www.instagram.com/puppala_prudhvi_1015",
+        link: "https://www.instagram.com/puppala_prudhvi_1015?lqvp=MTFtaHY0eGIxM2VudA==",
       },
     ],
   },
