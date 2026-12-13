@@ -40,7 +40,6 @@ portfolio-prudhvi/
   |- app/
     |-- 5-layout.tsx
     |-- 6-page.tsx
-    |-- 7-sitemap.ts
     |-- apple-icon.png
     |-- favicon.ico
     |-- globals.css
@@ -48,6 +47,7 @@ portfolio-prudhvi/
     |-- icon2.png
     |-- layout.tsx
     |-- page.tsx
+    |-- sitemap.ts
   |- components/
     |-- main/
     |-- sub/
